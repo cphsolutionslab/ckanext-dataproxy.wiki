@@ -19,7 +19,7 @@ In order to preview the resource, you must create a dataproxy explorer view for 
 ![create-view-1](http://imgur.com/DEWP8oP.png)
 ![create-view-2](http://imgur.com/W2UcJ7L.png)
 
-Now, if you navigate to the resource, you will be able to preview it:
+Now you're able to preview the resource:
 ![recline-preview](http://imgur.com/nvbzAuI.png)
 
 The resource is also accessible at api/3/action/datastore_search regardless if datastore extension itself is set up or not. The API response format is compatible with datastore resources*
