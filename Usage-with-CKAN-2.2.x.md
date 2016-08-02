@@ -1,5 +1,3 @@
-Usage
--------
 *Using this module assumes that CKAN server can access the database which is being proxied via resource.*
 
 Create a dataset and navigate to resource adding form:
